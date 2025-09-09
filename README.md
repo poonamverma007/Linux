@@ -1,0 +1,2 @@
+# Linux
+pratice linux
